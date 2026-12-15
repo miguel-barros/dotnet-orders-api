@@ -1,8 +1,8 @@
-using Orders.Api.Application;
-using Orders.Api.Infrastructure;
+using OrdersApi.Application;
+using OrdersApi.Infrastructure;
 using Xunit;
 
-namespace Orders.Tests;
+namespace OrdersApi.Tests;
 
 public sealed class OrderServiceTests
 {

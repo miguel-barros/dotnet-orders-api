@@ -1,5 +1,5 @@
-using Orders.Api.Application;
-using Orders.Api.Infrastructure;
+using OrdersApi.Application;
+using OrdersApi.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 
