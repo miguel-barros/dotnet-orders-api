@@ -1,4 +1,4 @@
-namespace Orders.Api.Domain;
+namespace OrdersApi.Domain;
 
 public sealed class Order
 {
