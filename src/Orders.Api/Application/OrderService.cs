@@ -1,7 +1,7 @@
-using Orders.Api.Domain;
-using Orders.Api.Infrastructure;
+using OrdersApi.Domain;
+using OrdersApi.Infrastructure;
 
-namespace Orders.Api.Application;
+namespace OrdersApi.Application;
 
 public sealed record CreateOrderRequest(string Customer, int TotalCents);
 
