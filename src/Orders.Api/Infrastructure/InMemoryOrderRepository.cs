@@ -1,6 +1,6 @@
-using Orders.Api.Domain;
+using OrdersApi.Domain;
 
-namespace Orders.Api.Infrastructure;
+namespace OrdersApi.Infrastructure;
 
 public interface IOrderRepository
 {
