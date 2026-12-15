@@ -14,15 +14,13 @@ app.UseSwagger();
 app.UseSwaggerUI();
 
 app.MapGet("/orders", (OrderService service) => Results.Ok(service.List()))
-    .WithName("ListOrders")
-    .WithOpenApi();
+    .WithName("ListOrders");
 
 app.MapPost("/orders", (CreateOrderRequest request, OrderService service) =>
     {
         var order = service.Create(request);
         return Results.Created($"/orders/{order.Id}", order);
     })
-    .WithName("CreateOrder")
-    .WithOpenApi();
+    .WithName("CreateOrder");
 
 app.Run();
